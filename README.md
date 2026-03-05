@@ -69,3 +69,4 @@ This project uses the free [Jikan REST API v4](https://docs.api.jikan.moe/) — 
 ## License
 
 MIT
+"# anime-tracker" 
